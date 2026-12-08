@@ -1,0 +1,104 @@
+{
+  "link": {
+    "filename": "link.onnx",
+    "algorithm": "Pipeline",
+    "features": [
+      "distance_m",
+      "relative_speed_mps",
+      "battery_percent",
+      "previous_rssi_dbm",
+      "previous_snr_db",
+      "recent_delivery_ratio",
+      "history_count",
+      "terrain"
+    ],
+    "feature_count": 8,
+    "model_source": "synthetic",
+    "advisory_only": true,
+    "validated": true,
+    "preprocessing": "external",
+    "preprocessing_file": "link_preprocessing.json",
+    "onnx_input_features": 10,
+    "max_probability_error": 2.384185791015625e-07,
+    "label_agreement": 1.0
+  },
+  "failure": {
+    "filename": "failure.onnx",
+    "algorithm": "Pipeline",
+    "features": [
+      "distance_m",
+      "distance_change",
+      "rssi_mean",
+      "rssi_change",
+      "snr_mean",
+      "snr_change",
+      "recent_delivery_ratio",
+      "battery_percent",
+      "relative_speed_mps",
+      "terrain"
+    ],
+    "feature_count": 10,
+    "model_source": "synthetic",
+    "advisory_only": true,
+    "validated": true
+  },
+  "difficulty": {
+    "filename": "difficulty.onnx",
+    "algorithm": "LinearRegression",
+    "features": [
+      "distance_km",
+      "elevation_gain_m",
+      "max_altitude_m",
+      "average_slope_deg",
+      "terrain_difficulty",
+      "experience_level",
+      "fitness_level",
+      "previous_max_altitude_m",
+      "backpack_weight_kg"
+    ],
+    "feature_count": 9,
+    "model_source": "synthetic",
+    "advisory_only": true,
+    "validated": true
+  },
+  "anomaly": {
+    "filename": "anomaly.onnx",
+    "algorithm": "IsolationForest",
+    "features": [
+      "speed_mps",
+      "recent_speed_mps",
+      "speed_change_mps",
+      "speed_variability",
+      "heading_change_deg",
+      "rest_duration_s",
+      "slope_deg",
+      "altitude_m"
+    ],
+    "feature_count": 8,
+    "model_source": "synthetic",
+    "advisory_only": true,
+    "validated": true
+  },
+  "eta": {
+    "filename": "eta.onnx",
+    "algorithm": "XGBRegressor",
+    "features": [
+      "remaining_distance_m",
+      "distance_covered_m",
+      "altitude_m",
+      "speed_mps",
+      "average_speed_mps",
+      "recent_speed_mps",
+      "elevation_gain_m",
+      "slope_deg",
+      "rest_duration_s",
+      "is_resting",
+      "timestamp"
+    ],
+    "feature_count": 11,
+    "output_unit": "seconds",
+    "model_source": "synthetic",
+    "advisory_only": true,
+    "validated": true
+  }
+}

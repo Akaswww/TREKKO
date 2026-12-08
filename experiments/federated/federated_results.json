@@ -1,0 +1,19 @@
+{
+    "method": "federated",
+    "algorithm": "Flower FedAvg",
+    "execution": "in_process_simulation",
+    "clients": 50,
+    "rounds": 10,
+    "local_epochs": 2,
+    "communication_bytes": 11268000,
+    "communication_mib": 10.746002197265625,
+    "test": {
+        "accuracy": 0.817,
+        "precision": 0.6661311053984575,
+        "recall": 0.4416276097145292,
+        "f1": 0.531129900076864,
+        "roc_auc": 0.8459518146248848,
+        "brier_score": 0.12728312611579895,
+        "loss": 0.3954610228538513
+    }
+}

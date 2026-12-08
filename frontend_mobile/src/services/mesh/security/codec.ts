@@ -1,0 +1,12 @@
+export type Kind=1|2|3;
+const H=46;
+const validId=(n:number,max:number)=>Number.isInteger(n)&&n>=1&&n<=max;
+const equal=(a:Uint8Array,b:Uint8Array)=>a.length===b.length&&a.every((v,i)=>v===b[i]);
+function keyFor(key:Uint8Array){if(key.length!==32)throw Error('Invalid key');return crypto.subtle.importKey('raw',new Uint8Array(key),{name:'AES-GCM'},false,['encrypt','decrypt']);}
+export async function seal(key:Uint8Array,exp:Uint8Array,sender:number,recipient:number,kind:Kind,payload:Uint8Array,ttl=300,now=Math.floor(Date.now()/1000)){
+ if(exp.length!==16||![1,2,3].includes(kind)||!validId(sender,65534)||!validId(recipient,65535)||!validId(ttl,3600)||payload.length>160||!Number.isSafeInteger(now)||now<0||(kind===3&&(payload.length!==16||recipient===65535)))throw Error('Invalid packet');
+ const h=new Uint8Array(H),v=new DataView(h.buffer);h[0]=1;h[1]=kind;h.set(exp,2);h.set(crypto.getRandomValues(new Uint8Array(16)),18);v.setUint16(34,sender);v.setUint16(36,recipient);v.setBigUint64(38,BigInt(now+ttl));const nonce=crypto.getRandomValues(new Uint8Array(12));const c=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv:nonce,additionalData:h,tagLength:128},await keyFor(key),new Uint8Array(payload)));const out=new Uint8Array(H+12+c.length);out.set(h);out.set(nonce,H);out.set(c,H+12);return out;
+}
+export class Receiver{private seen=new Map<string,number>();constructor(private key:Uint8Array,private exp:Uint8Array,private recipient:number){if(key.length!==32||exp.length!==16||!validId(recipient,65534))throw Error('Invalid receiver');}
+ async open(packet:Uint8Array,now=Math.floor(Date.now()/1000)){if(packet.length<74||packet.length>234)throw Error('Invalid size');const h=packet.slice(0,H),v=new DataView(h.buffer),kind=h[1],sender=v.getUint16(34),recipient=v.getUint16(36),expiry=Number(v.getBigUint64(38));const payload=new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:packet.slice(H,H+12),additionalData:h,tagLength:128},await keyFor(this.key),packet.slice(H+12)));if(h[0]!==1||![1,2,3].includes(kind)||!equal(h.slice(2,18),this.exp)||!validId(sender,65534)||(recipient!==this.recipient&&recipient!==65535)||expiry<=now||expiry>now+3600||(kind===3&&(payload.length!==16||recipient===65535)))throw Error('Invalid metadata');const id=h.slice(18,34),k=Array.from(id,b=>b.toString(16).padStart(2,'0')).join('');for(const [p,t] of this.seen)if(t<=now)this.seen.delete(p);if(this.seen.has(k)||this.seen.size>=10000)throw Error('Replay rejected');this.seen.set(k,expiry);return {kind,id,sender,recipient,payload,expiry};}
+}

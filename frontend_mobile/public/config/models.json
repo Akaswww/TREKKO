@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "id": "trekko-standard-ai",
+      "name": "TREKKO Offline Companion",
+      "model": "Qwen2.5-1.5B",
+      "format": "GGUF",
+      "quantization": "Q4_K_M",
+      "filename": "qwen.gguf",
+      "size_bytes": 986048512,
+      "sha256": "183715c435899236895da3869489cc30ac241476b4971a20285b1a462818a5b4",
+      "minimum_ram_gb": 8,
+      "download_url": null
+    }
+  ]
+}

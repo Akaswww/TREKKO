@@ -1,0 +1,5 @@
+journey_progress,status,fatigue_score,indicator_level,baseline_speed_mps,recent_speed_mps,pace_reduction_percent,recent_rest_percent,elapsed_hours,elevation_gain_m,method,advisory_only
+25.0,ESTIMATED,12.86,LOW,1.194,1.081,9.4,16.13,1.41,446.01,heuristic_movement_analysis,True
+50.0,ESTIMATED,27.35,MODERATE,1.194,1.002,16.09,48.39,2.82,901.03,heuristic_movement_analysis,True
+75.0,ESTIMATED,28.99,MODERATE,1.194,0.861,27.84,0.0,4.22,1400.0,heuristic_movement_analysis,True
+95.0,ESTIMATED,34.37,MODERATE,1.194,0.802,32.79,0.0,5.35,1601.98,heuristic_movement_analysis,True

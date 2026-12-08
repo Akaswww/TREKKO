@@ -1,0 +1,45 @@
+scenario,timestamp,simulated_gap_m
+Group moving together,0,15.0
+Group moving together,30,15.0
+Group moving together,60,15.0
+Group moving together,90,15.0
+Group moving together,120,15.0
+Group moving together,150,15.0
+Group moving together,180,15.0
+Group moving together,210,15.0
+Group moving together,240,15.0
+Group moving together,270,15.0
+Group moving together,300,15.0
+Gradually falling behind,0,20.0
+Gradually falling behind,30,29.0
+Gradually falling behind,60,38.0
+Gradually falling behind,90,47.0
+Gradually falling behind,120,56.0
+Gradually falling behind,150,65.0
+Gradually falling behind,180,74.0
+Gradually falling behind,210,83.0
+Gradually falling behind,240,92.0
+Gradually falling behind,270,101.0
+Gradually falling behind,300,110.0
+Rapid separation,0,30.0
+Rapid separation,30,54.0
+Rapid separation,60,78.0
+Rapid separation,90,102.0
+Rapid separation,120,126.0
+Rapid separation,150,150.0
+Rapid separation,180,174.0
+Rapid separation,210,198.0
+Rapid separation,240,222.0
+Rapid separation,270,246.0
+Rapid separation,300,270.0
+Returning towards group,0,300.0
+Returning towards group,30,279.0
+Returning towards group,60,258.0
+Returning towards group,90,237.0
+Returning towards group,120,216.0
+Returning towards group,150,195.0
+Returning towards group,180,174.0
+Returning towards group,210,153.0
+Returning towards group,240,132.0
+Returning towards group,270,111.0
+Returning towards group,300,90.0

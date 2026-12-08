@@ -1,0 +1,26 @@
+{
+    "data_source": "synthetic_rule_based",
+    "best_model": "Linear Regression",
+    "validation_results": {
+        "Linear Regression": {
+            "mae": 4.3035351706080585,
+            "rmse": 5.422392151578663,
+            "r2": 0.8986083850559077
+        },
+        "Random Forest": {
+            "mae": 5.472273404461154,
+            "rmse": 6.856109670051521,
+            "r2": 0.8379027277994038
+        },
+        "XGBoost": {
+            "mae": 4.370527404417992,
+            "rmse": 5.511801515993434,
+            "r2": 0.8952371427818051
+        }
+    },
+    "test_results": {
+        "mae": 4.234025013431932,
+        "rmse": 5.331249542614477,
+        "r2": 0.9039727998976095
+    }
+}

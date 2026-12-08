@@ -1,0 +1,37 @@
+{
+  "numeric_features": [
+    "distance_m",
+    "relative_speed_mps",
+    "battery_percent",
+    "previous_rssi_dbm",
+    "previous_snr_db",
+    "recent_delivery_ratio",
+    "history_count"
+  ],
+  "mean": [
+    1199.1063936666667,
+    0.43623915,
+    99.49999966666667,
+    -112.30778416666668,
+    1.0582158333333334,
+    0.28247933744768305,
+    2.5912333333333333
+  ],
+  "scale": [
+    496.0615667328008,
+    0.3086637475051843,
+    0.29295180490976475,
+    6.031788944562741,
+    9.717656175663757,
+    0.3025804765594507,
+    2.401390530273843
+  ],
+  "categorical_feature": "terrain",
+  "categories": [
+    "forest",
+    "open",
+    "ridge"
+  ],
+  "transformed_features": 10,
+  "handle_unknown": "ignore"
+}

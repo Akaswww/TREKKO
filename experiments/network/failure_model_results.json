@@ -1,0 +1,54 @@
+{
+    "data_source": "synthetic",
+    "best_model": "Logistic Regression",
+    "validation_results": {
+        "Logistic Regression": {
+            "accuracy": 0.6981132075471698,
+            "precision": 0.700228832951945,
+            "recall": 0.7989556135770235,
+            "f1": 0.7463414634146341,
+            "roc_auc": 0.7711821020836533,
+            "brier_score": 0.19475315400524928
+        },
+        "Random Forest": {
+            "accuracy": 0.6879535558780842,
+            "precision": 0.6900452488687783,
+            "recall": 0.7963446475195822,
+            "f1": 0.7393939393939394,
+            "roc_auc": 0.7507295346336968,
+            "brier_score": 0.2029305156191081
+        },
+        "XGBoost": {
+            "accuracy": 0.6850507982583455,
+            "precision": 0.6930232558139535,
+            "recall": 0.7780678851174935,
+            "f1": 0.7330873308733087,
+            "roc_auc": 0.7453113534360655,
+            "brier_score": 0.20804843306541443
+        }
+    },
+    "test_results": {
+        "accuracy": 0.7560581583198708,
+        "precision": 0.7901554404145078,
+        "recall": 0.8133333333333334,
+        "f1": 0.8015768725361366,
+        "roc_auc": 0.81575956284153,
+        "brier_score": 0.16977369320098112
+    },
+    "training_sessions": [
+        "SIM-42",
+        "SIM-43",
+        "SIM-44",
+        "SIM-45",
+        "SIM-46",
+        "SIM-47"
+    ],
+    "validation_sessions": [
+        "SIM-48",
+        "SIM-49"
+    ],
+    "testing_sessions": [
+        "SIM-50",
+        "SIM-51"
+    ]
+}

@@ -1,0 +1,5 @@
+latitude,longitude,deviation_m,status,nearest_trail_latitude,nearest_trail_longitude,estimated_route_progress_percent,recommended_action,scenario,simulated_offset_m
+30.452452241265664,78.11669608942107,10.0,ON_TRAIL,30.45236244820574,78.11670601371665,16.09,Continue monitoring,Normal movement,10
+30.452721957447405,78.13346733904014,50.0,CAUTION,30.452273491522305,78.13341202743331,31.98,Check planned route,Small deviation,50
+30.450008061338252,78.1544870361063,100.0,OFF_TRAIL,30.449121504369344,78.1542949738135,52.12,Review location and surroundings,Off trail,100
+30.449561885452038,78.17310764322261,250.0,HIGH_DEVIATION,30.447306830998322,78.17309226978384,70.11,Notify trek leader and assess location,Large deviation,250

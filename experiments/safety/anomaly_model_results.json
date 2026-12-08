@@ -1,0 +1,19 @@
+{
+    "algorithm": "Isolation Forest",
+    "data_source": "synthetic",
+    "training_samples": 71054,
+    "validation_samples": 28589,
+    "testing_samples": 30553,
+    "contamination": 0.03,
+    "test_flagged_rate": 0.038981442084247045,
+    "features": [
+        "speed_mps",
+        "recent_speed_mps",
+        "speed_change_mps",
+        "speed_variability",
+        "heading_change_deg",
+        "rest_duration_s",
+        "slope_deg",
+        "altitude_m"
+    ]
+}

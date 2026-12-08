@@ -1,0 +1,5 @@
+scenario,trekker_id,current_distance_m,predicted_distance_m,separation_rate_mps,forecast_minutes,movement_trend,status,recommended_action,algorithm,advisory_only
+Group moving together,TRK-005,10.76,7.44,-0.011,5.0,STABLE,WITHIN_GROUP_RANGE,Continue monitoring,Linear Regression,True
+Gradually falling behind,TRK-005,112.74,204.23,0.305,5.0,MOVING_APART,SEPARATION_WARNING,Check trekker and coordinate with group,Linear Regression,True
+Rapid separation,TRK-005,267.67,507.31,0.799,5.0,MOVING_APART,HIGH_SEPARATION,Check trekker and coordinate with group,Linear Regression,True
+Returning towards group,TRK-005,90.91,0.0,-0.695,5.0,GETTING_CLOSER,WITHIN_GROUP_RANGE,Continue monitoring,Linear Regression,True

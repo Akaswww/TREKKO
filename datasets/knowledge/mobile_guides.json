@@ -1,0 +1,173 @@
+[
+  {
+    "id": "tent",
+    "category": "Camping",
+    "title": "Pitching a dome tent",
+    "text": "Choose level stable ground outside drainage channels and rockfall zones. Lay out the tent, assemble poles according to the manufacturer instructions, attach the inner tent and rainfly, stake the corners and tension guy lines. Maintain ventilation.",
+    "review_reference": "Manufacturer instructions",
+    "reference_url": null,
+    "review_status": "draft_unverified"
+  },
+  {
+    "id": "site",
+    "category": "Camping",
+    "title": "Selecting a campsite",
+    "text": "Avoid exposed ridges, unstable slopes, flood channels and dead branches. Use established durable sites where permitted. Check wind exposure and escape options.",
+    "review_reference": "Leave No Trace",
+    "reference_url": "https://lnt.org/",
+    "review_status": "draft_unverified"
+  },
+  {
+    "id": "sleep",
+    "category": "Camping",
+    "title": "Sleeping system",
+    "text": "Choose a sleeping bag and insulated mat appropriate for expected overnight temperatures. Keep insulation dry and carry spare dry layers.",
+    "review_reference": "Manufacturer instructions",
+    "reference_url": null,
+    "review_status": "draft_unverified"
+  },
+  {
+    "id": "pack",
+    "category": "Equipment",
+    "title": "Packing a backpack",
+    "text": "Keep heavy items close to your back, balance the load, protect dry clothing and keep water, navigation and emergency equipment accessible.",
+    "review_reference": "REI Expert Advice",
+    "reference_url": "https://www.rei.com/learn/expert-advice",
+    "review_status": "draft_unverified"
+  },
+  {
+    "id": "boots",
+    "category": "Equipment",
+    "title": "Footwear and poles",
+    "text": "Use footwear suited to terrain and already tested for fit. Adjust trekking poles for comfort and inspect tips and locks before departure.",
+    "review_reference": "Manufacturer instructions",
+    "reference_url": null,
+    "review_status": "draft_unverified"
+  },
+  {
+    "id": "compass",
+    "category": "Navigation",
+    "title": "Map and compass",
+    "text": "Carry a map and compass as backups. Learn to orient the map, account for magnetic declination and identify terrain features before departure.",
+    "review_reference": "National Park Service",
+    "reference_url": "https://www.nps.gov/",
+    "review_status": "draft_unverified"
+  },
+  {
+    "id": "lost",
+    "category": "Navigation",
+    "title": "Lost trail",
+    "text": "Stop and assess rather than wandering. Check your last reliable location and map. Contact your group or rescue services if available. Avoid hazardous shortcuts and remain in a safe location if uncertain.",
+    "review_reference": "National Park Service",
+    "reference_url": "https://www.nps.gov/",
+    "review_status": "draft_unverified"
+  },
+  {
+    "id": "gpx",
+    "category": "Navigation",
+    "title": "Offline GPS route",
+    "text": "Download maps and route files before departure. Check GPS accuracy and observation age. A GPX line does not guarantee a safe or passable trail.",
+    "review_reference": "National Park Service",
+    "reference_url": "https://www.nps.gov/",
+    "review_status": "draft_unverified"
+  },
+  {
+    "id": "cold",
+    "category": "Winter trekking",
+    "title": "Cold protection",
+    "text": "Use adjustable layers, wind protection and dry insulation. Avoid sweating excessively and change wet layers when safe. Persistent shivering or confusion warrants urgent assessment and assistance.",
+    "review_reference": "Wilderness Medical Society",
+    "reference_url": "https://wms.org/",
+    "review_status": "draft_unverified"
+  },
+  {
+    "id": "altitude",
+    "category": "High altitude",
+    "title": "Acclimatization and warning signs",
+    "text": "Ascend gradually. Do not ascend with symptoms of altitude illness. Severe symptoms such as confusion, difficulty walking or breathlessness at rest require urgent assistance and descent when safe.",
+    "review_reference": "CDC Yellow Book",
+    "reference_url": "https://www.cdc.gov/yellow-book/",
+    "review_status": "draft_unverified"
+  },
+  {
+    "id": "lightning",
+    "category": "Weather",
+    "title": "Lightning safety",
+    "text": "Plan to avoid exposed terrain during thunderstorms. Seek a substantial building or enclosed hard-topped vehicle if available. Tents are not lightning shelters. No outdoor location is completely safe during lightning.",
+    "review_reference": "National Weather Service",
+    "reference_url": "https://www.weather.gov/safety/lightning",
+    "review_status": "draft_unverified"
+  },
+  {
+    "id": "water",
+    "category": "Hydration",
+    "title": "Safe drinking water",
+    "text": "Carry adequate water and a treatment method. Follow filter and disinfectant instructions; not all filters remove viruses. Boiling is an effective method for microbial contamination. Avoid chemically contaminated water.",
+    "review_reference": "CDC",
+    "reference_url": "https://www.cdc.gov/healthy-water/",
+    "review_status": "draft_unverified"
+  },
+  {
+    "id": "food",
+    "category": "Nutrition",
+    "title": "Food and energy",
+    "text": "Carry familiar energy-rich foods and regular snacks, plus a reserve. Plan meals around trip duration and cooking restrictions.",
+    "review_reference": "General planning guidance",
+    "reference_url": null,
+    "review_status": "draft_unverified"
+  },
+  {
+    "id": "survival",
+    "category": "Survival",
+    "title": "Emergency shelter",
+    "text": "Prioritize a safe location, protection from wind and precipitation, dry insulation and communication. Avoid using combustion stoves inside tents.",
+    "review_reference": "National Park Service",
+    "reference_url": "https://www.nps.gov/",
+    "review_status": "draft_unverified"
+  },
+  {
+    "id": "firstaid",
+    "category": "First aid",
+    "title": "Injury response",
+    "text": "Check scene safety, seek qualified help and follow your first aid training. Serious injury, breathing difficulty or altered consciousness requires urgent emergency assistance.",
+    "review_reference": "Red Cross",
+    "reference_url": "https://www.redcross.org/",
+    "review_status": "draft_unverified"
+  },
+  {
+    "id": "sos",
+    "category": "Emergency",
+    "title": "Emergency communication",
+    "text": "Send your last reliable coordinates, observation time, situation and assistance needed. A queued SOS is not proof of delivery. Use alternative emergency communication if available.",
+    "review_reference": "TREKKO design",
+    "reference_url": null,
+    "review_status": "draft_unverified"
+  },
+  {
+    "id": "environment",
+    "category": "Environment",
+    "title": "Responsible camping",
+    "text": "Follow local rules, use durable surfaces, pack out waste, respect wildlife and minimize campsite impact.",
+    "review_reference": "Leave No Trace",
+    "reference_url": "https://lnt.org/",
+    "review_status": "draft_unverified"
+  },
+  {
+    "id": "plan",
+    "category": "Expedition planning",
+    "title": "Before departure",
+    "text": "Share your itinerary and return time with a trusted person. Check weather, route access, equipment, offline maps, battery and communication plans. Set turnaround criteria.",
+    "review_reference": "National Park Service",
+    "reference_url": "https://www.nps.gov/",
+    "review_status": "draft_unverified"
+  },
+  {
+    "id": "snow",
+    "category": "Mountaineering",
+    "title": "Snow terrain decisions",
+    "text": "Avoid avalanche terrain without appropriate training, equipment and current local assessment. A downloaded route or AI response cannot establish snow stability.",
+    "review_reference": "Avalanche.org",
+    "reference_url": "https://avalanche.org/",
+    "review_status": "draft_unverified"
+  }
+]

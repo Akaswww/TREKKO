@@ -1,0 +1,30 @@
+{
+  "link": {
+    "samples": 1000,
+    "passed": false,
+    "max_probability_error": 0.06493014097213745
+  },
+  "failure": {
+    "samples": 1000,
+    "passed": true,
+    "max_probability_error": 1.3411214286884743e-06
+  },
+  "difficulty": {
+    "samples": 1000,
+    "passed": true,
+    "mean_absolute_error": 3.0103089694799577e-06,
+    "max_absolute_error": 1.602820194079868e-05
+  },
+  "eta": {
+    "samples": 1000,
+    "passed": true,
+    "mean_absolute_error": 0.002923137741163373,
+    "max_absolute_error": 0.021484375
+  },
+  "anomaly": {
+    "samples": 1000,
+    "passed": true,
+    "label_agreement": 1.0,
+    "max_score_error": 3.546897635597901e-07
+  }
+}

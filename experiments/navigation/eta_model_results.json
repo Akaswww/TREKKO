@@ -1,0 +1,71 @@
+{
+    "data_source": "synthetic",
+    "best_model": "XGBoost",
+    "features": [
+        "remaining_distance_m",
+        "distance_covered_m",
+        "altitude_m",
+        "speed_mps",
+        "average_speed_mps",
+        "recent_speed_mps",
+        "elevation_gain_m",
+        "slope_deg",
+        "rest_duration_s",
+        "is_resting",
+        "timestamp"
+    ],
+    "validation_results": {
+        "Distance-Speed Baseline": {
+            "mae_seconds": 1990.194674556577,
+            "mae_minutes": 33.169911242609615,
+            "rmse_minutes": 46.896699523847204,
+            "r2": 0.846656207979664
+        },
+        "Linear Regression": {
+            "mae_seconds": 1184.0084476419763,
+            "mae_minutes": 19.73347412736627,
+            "rmse_minutes": 26.781428802703793,
+            "r2": 0.9499908898917739
+        },
+        "Random Forest": {
+            "mae_seconds": 836.6620201738872,
+            "mae_minutes": 13.94436700289812,
+            "rmse_minutes": 19.85046192712339,
+            "r2": 0.9725259379302708
+        },
+        "XGBoost": {
+            "mae_seconds": 724.9188842773438,
+            "mae_minutes": 12.081981404622395,
+            "rmse_minutes": 17.519338521251942,
+            "r2": 0.9785998463630676
+        }
+    },
+    "test_results": {
+        "mae_seconds": 980.8855590820312,
+        "mae_minutes": 16.34809265136719,
+        "rmse_minutes": 24.827390228446397,
+        "r2": 0.9637686014175415
+    },
+    "baseline_test_results": {
+        "mae_seconds": 2247.2740844248588,
+        "mae_minutes": 37.454568073747645,
+        "rmse_minutes": 49.324670879323705,
+        "r2": 0.856994909772389
+    },
+    "training_sessions": [
+        "NAV-100",
+        "NAV-101",
+        "NAV-102",
+        "NAV-103",
+        "NAV-104",
+        "NAV-105"
+    ],
+    "validation_sessions": [
+        "NAV-106",
+        "NAV-107"
+    ],
+    "testing_sessions": [
+        "NAV-108",
+        "NAV-109"
+    ]
+}

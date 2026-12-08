@@ -1,0 +1,91 @@
+{
+    "total_trekkers": 50,
+    "active_trekkers": 48,
+    "total_groups": 3,
+    "groups": [
+        {
+            "group_id": "GROUP-01",
+            "member_count": 15,
+            "members": [
+                "TRK-027",
+                "TRK-028",
+                "TRK-029",
+                "TRK-030",
+                "TRK-026",
+                "TRK-023",
+                "TRK-016",
+                "TRK-017",
+                "TRK-018",
+                "TRK-019",
+                "TRK-020",
+                "TRK-021",
+                "TRK-022",
+                "TRK-024",
+                "TRK-025"
+            ],
+            "center_latitude": 30.453949767245504,
+            "center_longitude": 78.10402378095367,
+            "average_speed_mps": 0.783
+        },
+        {
+            "group_id": "GROUP-02",
+            "member_count": 15,
+            "members": [
+                "TRK-031",
+                "TRK-032",
+                "TRK-033",
+                "TRK-034",
+                "TRK-035",
+                "TRK-036",
+                "TRK-038",
+                "TRK-039",
+                "TRK-040",
+                "TRK-041",
+                "TRK-042",
+                "TRK-043",
+                "TRK-044",
+                "TRK-045",
+                "TRK-037"
+            ],
+            "center_latitude": 30.457941528529524,
+            "center_longitude": 78.10796409665588,
+            "average_speed_mps": 0.853
+        },
+        {
+            "group_id": "GROUP-03",
+            "member_count": 15,
+            "members": [
+                "TRK-001",
+                "TRK-002",
+                "TRK-003",
+                "TRK-004",
+                "TRK-005",
+                "TRK-006",
+                "TRK-007",
+                "TRK-008",
+                "TRK-009",
+                "TRK-010",
+                "TRK-011",
+                "TRK-012",
+                "TRK-013",
+                "TRK-014",
+                "TRK-015"
+            ],
+            "center_latitude": 30.450009904604634,
+            "center_longitude": 78.10005531261761,
+            "average_speed_mps": 0.902
+        }
+    ],
+    "isolated_trekkers": [
+        "TRK-047",
+        "TRK-048",
+        "TRK-046"
+    ],
+    "unavailable_trekkers": [
+        "TRK-050",
+        "TRK-049"
+    ],
+    "algorithm": "DBSCAN",
+    "grouping_radius_m": 100,
+    "advisory_only": true
+}

@@ -1,0 +1,2 @@
+export function demoRows(t:number){return Array.from({length:50},(_,i)=>({trekker_id:`TRK-${String(i+1).padStart(3,'0')}`,serial:`DEMO-${String(i+1).padStart(6,'0')}`,name:i===0?'You':`Member ${i+1}`,latitude:30.45+Math.sin(i*.8)*.001+t*.000002,longitude:78.1+i*.00035+t*.000003,altitude_m:2200+t*.15+i*3,speed_mps:1,timestamp:Date.now()/1000,synthetic:true}))}
+export const demoRoute={type:'Feature',properties:{name:'Demo trail'},geometry:{type:'LineString',coordinates:Array.from({length:40},(_,i)=>[78.1+i*.0004,30.45+i*.0002])}};

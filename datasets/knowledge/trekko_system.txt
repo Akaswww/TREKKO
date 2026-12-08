@@ -1,0 +1,73 @@
+TREKKO SYSTEM DOCUMENTATION
+
+TREKKO is a prototype offline trekking safety and
+communication system.
+
+HARDWARE
+
+The proposed hardware uses an ESP32 microcontroller,
+a LoRa radio module, a NEO-6M GPS receiver and a
+manual SOS button.
+
+LOCATION TRACKING
+
+Location packets are scheduled every 30 seconds.
+Actual reception depends on radio connectivity.
+GPS locations include latitude, longitude, altitude,
+speed and observation timestamp.
+
+MESH COMMUNICATION
+
+TREKKO uses a proposed multi-hop communication
+network where intermediate devices can relay packets.
+
+The software prototype includes message prioritization,
+duplicate detection, hop limits and persistent queues.
+
+SOS messages receive the highest priority.
+
+NETWORK INTELLIGENCE
+
+XGBoost estimates acknowledged packet delivery
+probability using communication features.
+
+Logistic Regression estimates future link failure risk.
+
+Proactive routing combines immediate link reliability
+with predicted future failure risk.
+
+These models have been evaluated on synthetic data,
+not validated mountain radio measurements.
+
+NAVIGATION INTELLIGENCE
+
+TREKKO supports GPX route import, route deviation
+detection, estimated arrival time and historical
+rest-location clustering.
+
+Arrival-time predictions are estimates, not guarantees.
+
+SAFETY INTELLIGENCE
+
+TREKKO includes movement anomaly detection,
+group separation forecasting, movement-based fatigue
+indicators and smart check-in decisions.
+
+Movement indicators do not diagnose medical conditions.
+
+Communication loss does not necessarily mean that
+a trekker is injured or missing.
+
+The missing-trekker module generates simulated possible
+locations based on the last known GPS observation.
+It does not establish the person's actual location.
+
+OFFLINE OPERATION
+
+The proposed application uses a local backend,
+locally stored route information and downloaded AI models.
+
+Internet is required for initial model downloads.
+
+Manual SOS and deterministic safety decisions must
+remain independent of the language model.

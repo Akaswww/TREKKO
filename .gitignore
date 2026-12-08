@@ -1,0 +1,99 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+node_modules/
+.pytest_cache/
+.DS_Store
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+dist/
+
+# Android
+.gradle/
+build/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Firmware
+.pio/
+
+# Credentials
+.env
+.env.*
+!.env.example
+secrets.h
+*credentials*
+*.pem
+
+# Large AI models
+*.gguf
+*.onnx
+*.tflite
+*.safetensors
+*.pth
+*.pt
+*.pkl
+*.joblib
+
+# Maps and archives
+*.pmtiles
+*.mbtiles
+*.zip
+
+# Temporary files
+.DS_Store
+*.bak
+*.bak.*
+backups/
+REPORT_EVIDENCE/
+
+# Additional Python environments
+.venv*/
+venv*/
+**/site-packages/
+
+# Third-party local dependencies
+third_party/
+
+# Android backups
+android_backup_*/
+**/android_backup_*/
+
+# Native build caches
+build-android/
+CMakeFiles/
+*.o
+*.a
+*.dylib
+
+# Additional large artifacts
+*.apk
+*.aab
+*.gguf
+*.zip
+*.pmtiles
+
+# Private configuration
+secrets.h
+.env
+.env.*
+*.keystore
+*.jks
+*.pem
+
+# Research archive
+REPORT_EVIDENCE/
+
