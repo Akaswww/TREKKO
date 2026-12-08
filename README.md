@@ -1207,3 +1207,13 @@ GitHub: https://github.com/Akaswww
 ### TREKKO
 
 **Building technology beyond the limits of connectivity.**
+
+## Download Android Application
+
+[![Download APK](https://img.shields.io/badge/Download-TREKKO%20APK-brightgreen?style=for-the-badge&logo=android)](https://github.com/Akaswww/TREKKO/releases/tag/v6.1.0)
+
+- APK Size: 103 MB
+- Version: V6.1
+- Platform: Android
+- Core offline features require no running backend.
+
